@@ -1,0 +1,8 @@
+{
+  "gameId": "animal_sound_001",
+  "title": "동물 소리 맞추기",
+  "category": "동물",
+  "durationMin": 3,
+  "description": "소리를 듣고 같은 동물을 찾아보는 놀이예요",
+  "isImplemented": true
+}

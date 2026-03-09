@@ -1,0 +1,10 @@
+{
+  "gameId": "animal_sound_001",
+  "playedAt": "2026-03-09T10:00:00",
+  "completed": true,
+  "totalQuestions": 4,
+  "correctFirstTry": 3,
+  "totalTapCount": 5,
+  "playSeconds": 132.0,
+  "replayed": false
+}
